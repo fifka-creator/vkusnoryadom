@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вкусно.Рядом</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+</head>
+
+<body id="top">
+    <header class="header">
+        <div class="header__container">
+            <nav class="header__nav">
+                <img src="images/logo.svg" alt="Вкусно.Рядом">
+                <ul class="header__list">
+                    <li class="header__list-item">
+                        <a class="header__list-link active" href="#top">Главная</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="#pizza">Пицца</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="#burger">Бургеры</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="#cake">Десерты</a>
+                    </li>
+                </ul>
+                <a class="header__button" href="#menu">Заказать</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <div class="hero__text">
+                        <h1 class="hero__title">Доставим за 30 минут</h1>
+                        <p class="hero__desc">Горячая пицца, сочные бургеры и десерты до двери.</p>
+                    </div>
+                    <div class="hero__buttons">
+                        <a class="hero__button" href="#menu">Заказать</a>
+                        <a class="hero__scroll" href="#companies">
+                            <img class="hero__scroll-image" src="images/arrow-down.svg" alt="Вниз">
+                        </a>
+                    </div>
+                </div>
+                <img class="hero__image" src="images/pizza.svg" alt="Пицца">
+            </div>
+        </section>
+        <section class="companies" id="companies">
+            <div class="companies__container">
+                <ul class="companies__list">
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="images/pizza.svg" alt="Пицца">
+                    </li>
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="images/burger.svg" alt="Бургеры">
+                    </li>
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="images/cake.svg" alt="Десерты">
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="features">
+            <div class="features__container">
+                <div class="feature" id="pizza">
+                    <img class="feature__image" src="images/pizza.svg" alt="Пицца">
+                    <div class="feature__content">
+                        <h3 class="feature__title">Пицца</h3>
+                        <p class="feature__desc">Маргарита, пепперони и четыре сыра на тонком тесте.</p>
+                        <a class="feature__link" href="#menu">Смотреть цены</a>
+                    </div>
+                </div>
+                <div class="feature" id="burger">
+                    <div class="feature__content">
+                        <h3 class="feature__title">Бургеры</h3>
+                        <p class="feature__desc">Чизбургер 320 сом, чикенбургер 290 сом, двойной 430 сом.</p>
+                        <a class="feature__link" href="#menu">Заказать</a>
+                    </div>
+                    <img class="feature__image" src="images/burger.svg" alt="Бургеры">
+                </div>
+            </div>
+        </section>
+        <section class="mini-features" id="cake">
+            <div class="mini-features__container">
+                <div class="mini-feature">
+                    <header class="mini-feature__header">
+                        <img class="mini-feature__image" src="images/cake.svg" alt="">
+                        <h4 class="mini-feature__title">Капкейк</h4>
+                    </header>
+                    <p class="mini-feature__desc">Ягодный крем. 180 сом</p>
+                </div>
+                <div class="mini-feature">
+                    <header class="mini-feature__header">
+                        <img class="mini-feature__image" src="images/cake.svg" alt="">
+                        <h4 class="mini-feature__title">Чизкейк</h4>
+                    </header>
+                    <p class="mini-feature__desc">Клубничный соус. 240 сом</p>
+                </div>
+                <div class="mini-feature">
+                    <header class="mini-feature__header">
+                        <img class="mini-feature__image" src="images/cake.svg" alt="">
+                        <h4 class="mini-feature__title">Брауни</h4>
+                    </header>
+                    <p class="mini-feature__desc">Тёмный шоколад. 200 сом</p>
+                </div>
+            </div>
+        </section>
+        <section class="subscription" id="menu">
+            <div class="subscription__container">
+                <header class="subscription__header">
+                    <h2 class="subscription__title">Выберите свою <br> любимую пиццу</h2>
+                    <div class="subscription__tabs">
+                        <button class="subscription__tab active">30 см</button>
+                        <button class="subscription__tab">25 см</button>
+                    </div>
+                </header>
+                <div class="subscription__plans">
+                    <div class="subscription__plan">
+                        <p class="subscription__plan-title">Маргарита</p>
+                        <h2 class="subscription__plan-price">450<span> сом</span></h2>
+                        <p class="subscription__plan-features">Томаты <br>Моцарелла <br>Базилик</p>
+                        <a class="subscription__plan-button" href="#menu">Выбрать</a>
+                    </div>
+                    <div class="subscription__plan active">
+                        <p class="subscription__plan-title">Пепперони</p>
+                        <h2 class="subscription__plan-price">520<span> сом</span></h2>
+                        <p class="subscription__plan-features">Тонкое тесто <br>Острая колбаска <br>Моцарелла</p>
+                        <a class="subscription__plan-button" href="#menu">Выбрать</a>
+                    </div>
+                    <div class="subscription__plan">
+                        <p class="subscription__plan-title">Четыре сыра</p>
+                        <h2 class="subscription__plan-price">560<span> сом</span></h2>
+                        <p class="subscription__plan-features">Сливочный соус <br>Четыре вида сыра <br>Тонкое тесто</p>
+                        <a class="subscription__plan-button" href="#menu">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
